@@ -80,7 +80,7 @@ Every document has a job. **Persistent rules establish how an agent works; task 
 | Match a reference image | [UI Visual Fidelity Refinement](ui-workflows/ui-visual-fidelity-refinement.md) | After a working first render |
 | Finish a scoped task | [Project Closeout](project-workflows/project-closeout.md) | After verification and diff review |
 | Review a change, a scope, or a whole repository | [Unified Code Review & Repository Audit](review-workflows/unified-code-review-and-repository-audit.md) | Before merging, or as an audit-only health check |
-| Set up repository guidance | [Universal Agent Init](init-workflows/universal-agent-init.md) | On project adoption or instruction audit |
+| Set up repository guidance | [Universal Agent Init](init-workflows/universal-agent-init.md) | On first-time initialization, when no root agent guide exists |
 | Audit, repair, and deliver a repository | [Repository Audit, Repair & Closeout](project-workflows/repository-audit-repair-closeout.md) | Explicitly authorized execution and Git delivery |
 | Review local cleanup candidates | [Local Recycle Bin Cleanup](project-workflows/local-recycle-bin-cleanup.md) | Read-only audit, then user-selected recycling |
 
@@ -248,7 +248,7 @@ If a browser or screenshot comparison is unavailable, the protocol requires **an
 
 ### Universal Agent Init
 
-**Use when adopting or auditing a repository.** Inspect the actual source, commands, tests, and existing instructions before updating `AGENTS.md` or `CLAUDE.md`. Preserve valuable guidance and user changes instead of pasting a generic template.
+**Use for first-time repository initialization.** Create only a minimal root `AGENTS.md` by default, targeting 150–350 tokens or fewer. Prefer executable constraints and on-demand Skills or documentation over redundant prose; keep only durable, non-obvious project guidance. Existing root agent instructions are left unchanged.
 
 **Read:** [Source protocol](init-workflows/universal-agent-init.md)
 
@@ -300,7 +300,7 @@ agent-rules/          Codex, Claude Code, Antigravity, and universal persistent 
 ui-workflows/         Screenshot specification and visual refinement
 project-workflows/    Task closeout, audit-to-repair delivery, and local cleanup
 review-workflows/     Unified code review and repository audit
-init-workflows/       AGENTS.md / CLAUDE.md initialization
+init-workflows/       Minimal AGENTS.md initialization
 README.md            English navigation and protocol showcase
 MAINTENANCE.md       Prompt lifecycle and language policy
 ```
